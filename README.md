@@ -8,7 +8,7 @@ A responsive Arabic website for a fictional Levantine restaurant. It includes a 
 
 ## Live Website
 
-- [Open the updated website](https://m429696903-wq.github.io/Final-Project-Web1/)
+- [رابط الموقع](https://m429696903-wq.github.io/Final-Project-Web1/)
 
 ## Pages
 
