@@ -8,7 +8,8 @@ A responsive Arabic website for a fictional Levantine restaurant. It includes a 
 
 ## Live Website
 
-[Open the Zeitoun Restaurant website](https://m429696903-wq.github.io/Final-Project-Web1/)
+- [Open the home page](https://m429696903-wq.github.io/Final-Project-Web1/)
+- [Open the updated menu with dish photos](https://m429696903-wq.github.io/Final-Project-Web1/menu.html?v=755819e)
 
 ## Pages
 
