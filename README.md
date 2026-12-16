@@ -6,6 +6,10 @@
 
 A responsive Arabic website for a fictional Levantine restaurant. It includes a home page, menu, reservation form, and contact page.
 
+## Live Website
+
+[Open the Zeitoun Restaurant website](https://m429696903-wq.github.io/Final-Project-Web1/)
+
 ## Pages
 
 - `index.html` — restaurant introduction and food gallery.
